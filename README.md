@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd?style=flat-square)](LICENSE.md)
+
 LGPD (Lei Geral de Proteção de Dados, Brazil's data protection law) core for [Laravel for Go](https://go.laravel.com): the LGPD data categories (art. 5) and legal bases (art. 7 and 11), typed on each personal data column, on top of the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine (inventory, export, anonymization, retention, audit log, consent ledger).
 
 Go port of [jeffersongoncalves/laravel-lgpd](https://github.com/jeffersongoncalves/laravel-lgpd).
